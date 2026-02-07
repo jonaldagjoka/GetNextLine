@@ -1,0 +1,11 @@
+Common-Core---GetNextLine
+
+This file contains placeholder text for the GetNextLine project.
+Use this file for notes, sample input, or quick testing.
+
+Example lines:
+Line 1: The quick brown fox jumps over the lazy dog.
+Line 2: Pack my box with five dozen liquor jugs.
+Line 3: Sphinx of black quartz, judge my vow.
+
+End of placeholder text.
